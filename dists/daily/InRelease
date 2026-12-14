@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: arm64
+Codename: daily
+Components: main
+Date: Mon, 14 Dec 2026 07:33:51 +0000
+Description: PegelWatch Paketquelle, Kanal daily
+Label: PegelWatch
+Origin: PegelWatch
+Suite: daily
+MD5Sum:
+ fdfbedcb767a18c81c580ceb2a198b1b             3494 main/binary-arm64/Packages
+ dafeb0255eda0db95ee696f0514fe49f             1002 main/binary-arm64/Packages.gz
+SHA1:
+ 17ca538f6c5e0b04b9d0812803ba48b9fc4c4b42             3494 main/binary-arm64/Packages
+ 96c7c6361541768e1b78ccb07204fa10d5f306f5             1002 main/binary-arm64/Packages.gz
+SHA256:
+ 5887e7f3ebb3a90b5138878a79b5ad3e9ea2f889e1c32f5d14e2c53f72631944             3494 main/binary-arm64/Packages
+ d989bf6c1255a972d57128a231bbe5db6c5f65993ad78cb7982e3e76e6d8c963             1002 main/binary-arm64/Packages.gz
+SHA512:
+ 8f009db6add13e41c195d542009e2a0c5f744fadf8a83f2e9f9306825a2f649bd2e7614884a9afa93982fca405567a52d766e730db05ea0a5bb829f0c869386c             3494 main/binary-arm64/Packages
+ 71b1fe6014644c37bbdd68adc1718b16441ccee83678f364fa91270f4678209a6d01b10d04f3da36ba2bb09d2884b440472307bf042c002e7c664992a6297b86             1002 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSBHAtj0/v+2gWcAI9c+/qphgWFCAUCax+b3wAKCRBc+/qphgWF
+CNIrAQC3Yp49YMZneW27gL6/TzGh8fHzoAkkwppYUmPNJPjW2AEAqSdYEbWWmOxk
+V3bx2/kA71/mqx/pk2iHyY2eHwLUYwk=
+=FU7d
+-----END PGP SIGNATURE-----

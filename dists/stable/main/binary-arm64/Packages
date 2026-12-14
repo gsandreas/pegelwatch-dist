@@ -1,0 +1,35 @@
+Package: pegelwatch
+Version: 2026.09.25.132347+g69b09ac
+Section: misc
+Priority: optional
+Architecture: arm64
+Maintainer: PegelWatch <gsandreas@users.noreply.github.com>
+Installed-Size: 34492
+Depends: systemd, adduser
+Recommends: polkitd, grafana
+Homepage: https://github.com/gsandreas/pegelwatch-dist
+Description: Mess- und Steuerungssoftware fuer Wasserpegel- und Pumpenueberwachung
+ auf dem Raspberry Pi (RIVERWatch, SEPWatch, PUMPWatch).
+Filename: pool/main/p/pegelwatch/pegelwatch_2026.09.25.132347+g69b09ac_arm64.deb
+Size: 16457552
+MD5sum: 6233d1a60dc0a5eaa4661ef375dded98
+SHA1: 7b98abe82255780ca99ffea3142ce40068c44d77
+SHA256: e9c4146a027847e7942e0e08462027593fb18929c1d9e1666f9f051bfce5a560
+
+Package: pegelwatch
+Version: 2026.12.14.082202+g3724edf
+Section: misc
+Priority: optional
+Architecture: arm64
+Maintainer: PegelWatch <gsandreas@users.noreply.github.com>
+Installed-Size: 35817
+Depends: systemd, adduser
+Recommends: polkitd, grafana
+Homepage: https://github.com/gsandreas/pegelwatch-dist
+Description: Mess- und Steuerungssoftware fuer Wasserpegel- und Pumpenueberwachung
+ auf dem Raspberry Pi (RIVERWatch, SEPWatch, PUMPWatch).
+Filename: pool/main/p/pegelwatch/pegelwatch_2026.12.14.082202+g3724edf_arm64.deb
+Size: 17434904
+MD5sum: 5dbf21d3f3dd962205e74f701fd8818c
+SHA1: 40dff9e7bd3f7ff3778b95081275c94aeec4ddea
+SHA256: eeb4d47e569a85fc7bfba0cc57e5eef3f6709a20bafe85df97d0528a762d8c4c

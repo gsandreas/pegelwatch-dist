@@ -1,0 +1,20 @@
+Architectures: arm64
+Codename: stable
+Components: main
+Date: Mon, 14 Dec 2026 07:33:51 +0000
+Description: PegelWatch Paketquelle, Kanal stable
+Label: PegelWatch
+Origin: PegelWatch
+Suite: stable
+MD5Sum:
+ a88e94af1e8939d4041159226c9d5e23             1397 main/binary-arm64/Packages
+ e8b29a9edfa07deab42766df2d999802              630 main/binary-arm64/Packages.gz
+SHA1:
+ 699d778039442826c1739ddbd92fca2b09021995             1397 main/binary-arm64/Packages
+ 5478a84e4cd2596549b90a5d636d36fae11ed7df              630 main/binary-arm64/Packages.gz
+SHA256:
+ 40b27c306630cc38608bf6ba63a803887d0197d376e0174823a36b7cad94c4c9             1397 main/binary-arm64/Packages
+ 17e55879562a23ca1cbce53c12992b8d2ef1989944a2cd8436f1cc8c5345fc5e              630 main/binary-arm64/Packages.gz
+SHA512:
+ c0acee71dedcd79bd61e009b258943bdb64f76a2c00f5c09c59ef0a113ea6595436231f423a00518956b780b90a5ee23d5fcc7dfbaba1f176f8f0b45b1f827d2             1397 main/binary-arm64/Packages
+ 5398d5d353a6100fa926b1c98403a64796c12f8eb89a487890e21d422cfb9e4a4c0dab5ddb322b459fccb397a02d3e0e4b11b7ec6f1f11cd59e56a42a5a409e4              630 main/binary-arm64/Packages.gz

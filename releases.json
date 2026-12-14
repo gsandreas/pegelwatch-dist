@@ -1,0 +1,64 @@
+{
+  "channels": {
+    "daily": "2026.12.14.082202+g3724edf",
+    "stable": "2026.12.14.082202+g3724edf"
+  },
+  "releases": [
+    {
+      "version": "2026.12.14.082202+g3724edf",
+      "build": "2026-12-14 08:22:02 (3724edf)",
+      "tag": "build-20261214-082202",
+      "uploaded_at": 1797233296,
+      "promoted_at": 1797233631,
+      "file": "pool/main/p/pegelwatch/pegelwatch_2026.12.14.082202+g3724edf_arm64.deb",
+      "size": 17434904,
+      "sha256": "eeb4d47e569a85fc7bfba0cc57e5eef3f6709a20bafe85df97d0528a762d8c4c",
+      "changelog": "- SEPWatch (mehrere Behälter): neue Touch-Seite „Messstellen aufbauen“. Wer den Koffer bekommt, tippt je beschriftetem Anschluss nur „nicht belegt“ oder den Behältertyp an und startet mit einem Knopf die Überwachung. Dabei beginnen die Mengensummen bei 0, die Schläuche werden freigeblasen, und Hochwasser- und Leckalarm werden passend zum Behältertyp eingestellt. Die Seite erscheint von selbst, wenn die Anlage länger als 2 Stunden aus war. Auf einer zweiten Seite stehen Details, Alarmschwellen, Live-Werte und ein Namensfeld mit Bildschirmtastatur. In der Übersicht öffnet sie der neue Knopf „🧰 Aufbau“.\n- Keine verlorenen Mails mehr bei WLAN-Ausfall: Alarme, Entwarnungen, Pumpen- und Akkumeldungen, Laufberichte und der tägliche Bericht warten, bis Netz und Mailserver wieder erreichbar sind, und werden dann automatisch in der ursprünglichen Reihenfolge verschickt, auch nach einem Neustart. Bisher gingen Entwarnungen und Pumpenmeldungen dabei verloren, ebenso ein Alarm, der während des Ausfalls schon wieder vorbei war (z. B. eine kurze Leckage). Verspätete Mails nennen am Ende den Entstehungszeitpunkt.\n- Cloud-Frontend: Nach einem WLAN-Ausfall erscheint die Anlage nach höchstens 2 Minuten wieder als online (bisher bis zu 15 Minuten).\n- Konfiguration (SEPWatch): je Sensor die Beschriftung des Anschlusses am Koffer und ein neuer Abschnitt „Messstellen-Aufbau am Kiosk“ mit Pumpenleistung, Untergrenze des Leckalarms und Hochwasser in % der Füllhöhe."
+    },
+    {
+      "version": "2026.12.13.132535+gbb8f245",
+      "build": "2026-12-13 13:25:35 (bb8f245)",
+      "tag": "build-20261213-132535",
+      "uploaded_at": 1797164913,
+      "promoted_at": null,
+      "file": "pool/main/p/pegelwatch/pegelwatch_2026.12.13.132535+gbb8f245_arm64.deb",
+      "size": 17367790,
+      "sha256": "f565e6beb04eacf7a979c7fbacb699dcaad9179c7afd191a655215cd88a7f7c7",
+      "changelog": "- Deutlich weniger Schreiblast auf der SD-Karte: Die Zustandsdatenbank lief versehentlich ohne den sparsamen WAL-Modus, und die Behältersummen (gefüllt/abgepumpt) wurden bei jeder Messung neu geschrieben. Auf einer Anlage mit Behälter kamen so über 5 GB pro Tag zusammen. Jetzt werden die Summen höchstens einmal pro Minute und beim Beenden des Dienstes gespeichert, unveränderte Zustandswerte gar nicht mehr. Nach einem Stromausfall fehlt im ungünstigsten Fall die Summenänderung der letzten Minute."
+    },
+    {
+      "version": "2026.11.22.114756+g3c69681",
+      "build": "2026-11-22 11:47:56 (3c69681)",
+      "tag": "build-20261122-114756",
+      "uploaded_at": 1795345192,
+      "promoted_at": null,
+      "file": "pool/main/p/pegelwatch/pegelwatch_2026.11.22.114756+g3c69681_arm64.deb",
+      "size": 17353630,
+      "sha256": "10063356201282be296019f552e9d0817dfdca8038d1fdfe87641ec522965b55",
+      "changelog": "- Nach PegelWatch- und Betriebssystem-Updates wird der apt-Paket-Cache geleert, damit die SD-Karte nicht mit alten Update-Paketen vollläuft.\n- InfluxDB: Ein Fehler in den Einstellungen eines Ziels (z. B. fehlendes Token am optionalen FHEM-Ziel) schaltet nur noch dieses Ziel ab. Die lokale Aufzeichnung läuft weiter.\n- InfluxDB: Ein wegen eines Konfigurationsfehlers abgeschaltetes Ziel wird sofort gemeldet: im Live-Status mit Grund, im Einsatztagebuch und per Mail. Der Live-Status zeigt ein Ziel nur noch als in Ordnung, wenn es auch Messwerte annimmt.\n- Konfigurationsseite: „Speichern“ übernimmt eingetragene Tokens und Passwörter mit. Unter den Feldern steht, ob ein Token hinterlegt ist; beim Speichern eines aktivierten Ziels ohne Token und beim Neustart mit ungespeicherten Zugangsdaten fragt die Seite nach.\n- InfluxDB mit API-Version v2: Das Token darf leer bleiben (InfluxDB 1.8+ ohne Anmeldung).\n- Nach dem Speichern der Konfiguration funktioniert die Testmail wieder ohne Neustart (das SMTP-Passwort ging bisher bis zum Neustart verloren).\n- Neu: Hardware-Prüfsuite `afetest` für die 4-Kanal-Sensorplatine (eigenes Programm, nicht Teil des PegelWatch-Dienstes)."
+    },
+    {
+      "version": "2026.09.27.073205+ge35fccc",
+      "build": "2026-09-27 07:32:05 (e35fccc)",
+      "tag": "build-20260927-073205",
+      "uploaded_at": 1790487472,
+      "promoted_at": null,
+      "file": "pool/main/p/pegelwatch/pegelwatch_2026.09.27.073205+ge35fccc_arm64.deb",
+      "size": 16481900,
+      "sha256": "ab3b203cfdba7188733ff27bfc59d465188c7ae76f1218a193316a003237f17d",
+      "changelog": "- Updates ohne Cloud: Die Konfigurationsseite hat einen eigenen Abschnitt „Software-Updates“ mit Kanal (stable/daily), Auto-Update und dem Knopf „Jetzt installieren“. Die Anlage holt sich die Informationen direkt aus der öffentlichen Paketquelle.\n- Auto-Update installiert nur neuere Versionen und erst, wenn die Pumpe steht.\n- Der gewählte Kanal gilt jetzt auch für ein normales „apt upgrade“. Wer PegelWatch mit den üblichen apt-Läufen aktualisieren möchte, schaltet „Updates per apt erlauben“ ein.\n- Kanal und Auto-Update stehen jetzt unter [update] in der Konfiguration; bisherige Einstellungen unter [cloud] werden automatisch übernommen."
+    },
+    {
+      "version": "2026.09.25.132347+g69b09ac",
+      "build": "2026-09-25 13:23:47 (69b09ac)",
+      "tag": "build-20260925-132347",
+      "uploaded_at": 1790336815,
+      "promoted_at": 1790484390,
+      "file": "pool/main/p/pegelwatch/pegelwatch_2026.09.25.132347+g69b09ac_arm64.deb",
+      "size": 16457552,
+      "sha256": "e9c4146a027847e7942e0e08462027593fb18929c1d9e1666f9f051bfce5a560",
+      "changelog": "- Konfigurationsseite: Ist die installierte Version neuer als die im Kanal freigegebene, steht dort nicht mehr fälschlich „Update verfügbar“.\n- PegelWatch wird jetzt als Debian-Paket aus einer signierten Paketquelle verteilt. Updates bringen damit auch Dienst-Einstellungen, Dashboards, Dokumentation und die InfluxDB-Selbstheilung mit — auch auf Anlagen ohne SSH-Zugang.\n- Neue Anlagen lassen sich mit einem Befehl selbst einrichten: curl -fsSL https://gsandreas.github.io/pegelwatch-dist/install.sh | sudo sh\n- Updates werden per apt mit Signaturprüfung installiert; kommt der Dienst danach nicht hoch, wird automatisch die vorherige Version wiederhergestellt."
+    }
+  ],
+  "updated_at": 1797233631
+}
